@@ -33,3 +33,5 @@ modules/.dir-locals.el
 /.mc-lists.el
 /html/
 /blog/
+./history
+/history
